@@ -8,3 +8,5 @@ Detailed inventory.
 | | | | 335 | Source
 | MACDMP | | 256K | MACDMP MOBY1 | Source
 | | | 256K | MACDMP 6U256 | Source
+| Spacewar | 1968? | | WAR 44 | Source | Sampson DECtape
+| | 1976 | | SPCWAR 164 | Source | 
