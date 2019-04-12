@@ -3,6 +3,7 @@ Detailed inventory.
 | Program | Dating | Core | File name | Form | Symbols | Source | Comment
 | --- | --- | --- | --- | --- | --- | --- | ---
 | BIG | | | | Source
+| Dazzle Dart | | | DAZDRT 110 | Source
 | DDT | | | NTSDDT N77H | Source
 | | 1966 | 16K | | Binary | No | Part of @ LISP
 | GALAXY | | MS; GALAXY 18 | Source
