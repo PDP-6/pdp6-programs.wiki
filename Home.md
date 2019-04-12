@@ -1,6 +1,8 @@
 Detailed inventory.
 
-| Program | Form
-| --- | ---
-| MACDMP MOBY1 | Source
-| MACDMP 6U256 | Source
+| Program | Dating | Core | Version | Form | Source
+| --- | --- | --- | --- | --- | ---
+| DDT | | | NTSDDT N77H | Source
+| | 1966 | 16K | | Binary | Part of @ LISP
+| MACDMP | | 256K | MACDMP MOBY1 | Source
+| | | 256K | MACDMP 6U256 | Source
