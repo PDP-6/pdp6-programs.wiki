@@ -7,7 +7,7 @@ Detailed inventory.
 | DDT | | | NTSDDT N77H | Source
 | | 1966 | 16K | | Binary | No | Part of @ LISP
 | FLIGHT | | | DS; FLIGHT 306 | Source
-| GALAXY | | MS; GALAXY 18 | Source
+| GALAXY | | | MS; GALAXY 18 | Source
 | GAS | | | DISP GAS3 | Source | | | Does not assemble
 | LIFE | | | LIFE BIN | Binary | SBLK
 | | | | RWG; MLIFE 21 | Source
