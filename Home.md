@@ -1,16 +1,16 @@
 Detailed inventory.
 
-| Program | Dating | Core | File name | Form | Source
-| --- | --- | --- | --- | --- | ---
+| Program | Dating | Core | File name | Form | Symbols | Source | Comment
+| --- | --- | --- | --- | --- | --- | --- | ---
 | DDT | | | NTSDDT N77H | Source
-| | 1966 | 16K | | Binary | Part of @ LISP
-| LISP | 1966 | 16K | @ LISP | Binary
+| | 1966 | 16K | | Binary | No | Part of @ LISP
+| LISP | 1966 | 16K | @ LISP | Binary | DDT
 | MACDMP | | 256K | MACDMP MOBY1 | Source
 | | | 256K | MACDMP 6U256 | Source
-| MIDAS | | 256K | @ MIDAS | Binary
-| Spacewar | 1968? | | WAR 44 | Source | Sampson DECtape
-| | 1976 | | SPCWAR 164 | Source | 
-| STINK | | | @ STINK | Binary
+| MIDAS | | 256K | @ MIDAS | Binary | DDT
+| Spacewar | 1968? | | WAR 44 | Source | | Sampson DECtape
+| | 1976 | | SPCWAR 164 | Source
+| STINK | | >16K | @ STINK | Binary | SBLK
 | SYSTEM GEN | | | SYSTEM GEN | Source
-| TECO | | 256K | @ TECO | Binary
+| TECO | | 256K | @ TECO | Binary | No | | Code at 776000
 | | | | TECO 335 | Source
