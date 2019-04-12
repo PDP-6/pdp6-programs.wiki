@@ -2,6 +2,7 @@ Detailed inventory.
 
 | Program | Dating | Core | File name | Form | Symbols | Source | Comment
 | --- | --- | --- | --- | --- | --- | --- | ---
+| BIG | | | | Source
 | DDT | | | NTSDDT N77H | Source
 | | 1966 | 16K | | Binary | No | Part of @ LISP
 | GALAXY | | MS; GALAXY 18 | Source
@@ -10,6 +11,8 @@ Detailed inventory.
 | MACDMP | | 256K | MACDMP MOBY1 | Source
 | | | 256K | MACDMP 6U256 | Source
 | MIDAS | | 256K | @ MIDAS | Binary | DDT
+| MUSCOM | | | | Source
+| MUSRUN | | | | Source
 | PORNISM | | | RWG; PORNIS 24 | | | | Does not assemble
 | Spacewar | 1968? | | WAR 44 | Source | | Sampson DECtape
 | | 1976 | | SPCWAR 164 | Source
