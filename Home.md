@@ -4,6 +4,7 @@ Detailed inventory.
 | --- | --- | --- | --- | --- | ---
 | DDT | | | NTSDDT N77H | Source
 | | 1966 | 16K | | Binary | Part of @ LISP
+| LISP | 1966 | 16K | @ LISP | Binary
 | MACDMP | | 256K | MACDMP MOBY1 | Source
 | | | 256K | MACDMP 6U256 | Source
 | MIDAS | | 256K | @ MIDAS | Binary
