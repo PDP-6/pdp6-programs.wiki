@@ -8,5 +8,6 @@ Detailed inventory.
 | | | | TECO 335 | Source
 | MACDMP | | 256K | MACDMP MOBY1 | Source
 | | | 256K | MACDMP 6U256 | Source
+| MIDAS | | 256K | @ MIDAS | Binary
 | Spacewar | 1968? | | WAR 44 | Source | Sampson DECtape
 | | 1976 | | SPCWAR 164 | Source | 
