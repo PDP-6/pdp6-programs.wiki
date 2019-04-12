@@ -11,5 +11,6 @@ Detailed inventory.
 | Spacewar | 1968? | | WAR 44 | Source | Sampson DECtape
 | | 1976 | | SPCWAR 164 | Source | 
 | STINK | | | @ STINK | Binary
+| SYSTEM GEN | | | SYSTEM GEN | Source
 | TECO | | 256K | @ TECO | Binary
 | | | | TECO 335 | Source
