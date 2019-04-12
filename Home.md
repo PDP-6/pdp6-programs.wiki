@@ -4,5 +4,7 @@ Detailed inventory.
 | --- | --- | --- | --- | --- | ---
 | DDT | | | NTSDDT N77H | Source
 | | 1966 | 16K | | Binary | Part of @ LISP
+| TECO | | 256K | | Binary
+| | | | 335 | Source
 | MACDMP | | 256K | MACDMP MOBY1 | Source
 | | | 256K | MACDMP 6U256 | Source
