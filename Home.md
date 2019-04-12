@@ -10,6 +10,7 @@ Detailed inventory.
 | MACDMP | | 256K | MACDMP MOBY1 | Source
 | | | 256K | MACDMP 6U256 | Source
 | MIDAS | | 256K | @ MIDAS | Binary | DDT
+| PORNISM | | | RWG; PORNIS 24 | | | | Does not assemble
 | Spacewar | 1968? | | WAR 44 | Source | | Sampson DECtape
 | | 1976 | | SPCWAR 164 | Source
 | STINK | | >16K | @ STINK | Binary | SBLK
