@@ -4,11 +4,11 @@ Detailed inventory.
 | --- | --- | --- | --- | --- | ---
 | DDT | | | NTSDDT N77H | Source
 | | 1966 | 16K | | Binary | Part of @ LISP
-| TECO | | 256K | @ TECO | Binary
-| | | | TECO 335 | Source
 | MACDMP | | 256K | MACDMP MOBY1 | Source
 | | | 256K | MACDMP 6U256 | Source
 | MIDAS | | 256K | @ MIDAS | Binary
 | Spacewar | 1968? | | WAR 44 | Source | Sampson DECtape
 | | 1976 | | SPCWAR 164 | Source | 
 | STINK | | | @ STINK | Binary
+| TECO | | 256K | @ TECO | Binary
+| | | | TECO 335 | Source
