@@ -4,6 +4,7 @@ Detailed inventory.
 | --- | --- | --- | --- | --- | --- | --- | ---
 | DDT | | | NTSDDT N77H | Source
 | | 1966 | 16K | | Binary | No | Part of @ LISP
+| GALAXY | | MS; GALAXY 18 | Source
 | GAS | | | DISP GAS3 | Source | | | Does not assemble
 | LISP | 1966 | 16K | @ LISP | Binary | DDT
 | MACDMP | | 256K | MACDMP MOBY1 | Source
