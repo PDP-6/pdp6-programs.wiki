@@ -9,6 +9,8 @@ Detailed inventory.
 | FLIGHT | | | DS; FLIGHT 306 | Source
 | GALAXY | | MS; GALAXY 18 | Source
 | GAS | | | DISP GAS3 | Source | | | Does not assemble
+| LIFE | | | LIFE BIN | Binary | SBLK
+| | | | RWG; MLIFE 21 | Source
 | LISP | 1966 | 16K | @ LISP | Binary | DDT
 | MACDMP | | 256K | MACDMP MOBY1 | Source
 | | | 256K | MACDMP 6U256 | Source
