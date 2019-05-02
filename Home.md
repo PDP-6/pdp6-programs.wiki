@@ -3,15 +3,15 @@ Detailed inventory.
 | Program | Dating | Core | File name | Form | Symbols | Source
 | --- | --- | --- | --- | --- | --- | ---
 | 3406 | 1974 | | STAN.K; 3406 40 | Source
-| BIG | | | | Source
-| Dazzle Dart | | | DAZDRT 110 | Source
+| BIG | 1968-1972 | | | Source
+| Dazzle Dart | 1976 | 16K | DAZDRT 110 | Source
 | DDT | | | NTSDDT N77H | Source
 | | 1966 | 16K | | Binary | No | Part of @ LISP
-| FLIGHT | | | DS; FLIGHT 306 | Source
-| GALAXY | | | MS; GALAXY 18 | Source
-| GAS | | | DISP GAS3 | Source | |
+| FLIGHT | | 16K | DS; FLIGHT 306 | Source
+| GALAXY | | 16K | MS; GALAXY 18 | Source
+| GAS | | 16K | DISP GAS3 | Source | |
 | LIFE | | | LIFE BIN | Binary | SBLK
-| | | | RWG; MLIFE 21 | Source
+| | | 16K | RWG; MLIFE 21 | Source
 | LISP | 1966 | 16K | @ LISP | Binary | DDT
 | MACDMP | | 256K | MACDMP MOBY1 | Source
 | | | 256K | MACDMP 6U256 | Source
@@ -21,6 +21,7 @@ Detailed inventory.
 | PORNISM | | | RWG; PORNIS 24 | | |
 | Spacewar | 1966? | 16K | WAR 44 | Source | | Sampson DECtape
 | | 1976 | | SPCWAR 164 | Source
+| SLAVE | 16K | | BKPH; SLAVE 134 | Source
 | STINK | | >16K | @ STINK | Binary | SBLK
 | SYSTEM GEN | | | SYSTEM GEN | Source
 | TECO | | 256K | @ TECO | Binary | No | | Code at 776000
