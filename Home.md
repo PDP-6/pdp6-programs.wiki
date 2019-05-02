@@ -2,6 +2,7 @@ Detailed inventory.
 
 | Program | Dating | Core | File name | Form | Symbols | Source
 | --- | --- | --- | --- | --- | --- | ---
+| 3406 | 1974 | | STAN.K; 3406 40 | Source
 | BIG | | | | Source
 | Dazzle Dart | | | DAZDRT 110 | Source
 | DDT | | | NTSDDT N77H | Source
