@@ -19,7 +19,7 @@ Detailed inventory.
 | MUSCOM | | | | Source
 | MUSRUN | | | | Source
 | PORNISM | | | RWG; PORNIS 24 | | |
-| Spacewar | 1968? | | WAR 44 | Source | | Sampson DECtape
+| Spacewar | 1966? | 16K | WAR 44 | Source | | Sampson DECtape
 | | 1976 | | SPCWAR 164 | Source
 | STINK | | >16K | @ STINK | Binary | SBLK
 | SYSTEM GEN | | | SYSTEM GEN | Source
