@@ -25,6 +25,8 @@ Detailed inventory.
 | | 1976 | | SPCWAR 164 | Source
 | SLAVE | 16K | | BKPH; SLAVE 134 | Source
 | STINK | | >16K | @ STINK | Binary | SBLK
+| | | | @ STINK | Binary | No | Greenblatt DECtape
 | SYSTEM GEN | | | SYSTEM GEN | Source
 | TECO | | 256K | @ TECO | Binary | No | | Code at 776000
+| | | | @ TECO | Binary | No | Greenblatt DECtape
 | | | | TECO 335 | Source
