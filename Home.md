@@ -13,7 +13,7 @@ Detailed inventory.
 | GAS | | 16K | DISP GAS3 | Source | |
 | LIFE | | | LIFE BIN | Binary | SBLK
 | | | 16K | RWG; MLIFE 21 | Source
-| LISP | 1966 | 16K | @ LISP | Binary | DDT
+| LISP | 1966 | 16K | @ LISP | Binary | DDT | Samson DECtape
 | MACDMP | | 256K | MACDMP MOBY1 | Source
 | | | 256K | MACDMP 6U256 | Source
 | MIDAS | | 256K | @ MIDAS | Binary | DDT
