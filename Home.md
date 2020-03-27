@@ -4,6 +4,7 @@ Detailed inventory.
 | --- | --- | --- | --- | --- | --- | ---
 | 3406 | 1974 | | STAN.K; 3406 40 | Source
 | BIG | 1968-1972 | | | Source
+| CHESS | | 16K | @ CHESS | Binary | DDT | Greenblatt DECtape
 | Dazzle Dart | 1976 | 16K | DAZDRT 110 | Source
 | DDT | | | NTSDDT N77H | Source
 | | 1966 | 16K | | Binary | No | Part of @ LISP
@@ -16,6 +17,7 @@ Detailed inventory.
 | MACDMP | | 256K | MACDMP MOBY1 | Source
 | | | 256K | MACDMP 6U256 | Source
 | MIDAS | | 256K | @ MIDAS | Binary | DDT
+| | | 16K | @ MIDAS | Binary | DDT | Greenblatt DECtape
 | MUSCOM | | | | Source
 | MUSRUN | | | | Source
 | PORNISM | | | RWG; PORNIS 24 | | |
