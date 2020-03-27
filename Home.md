@@ -20,7 +20,7 @@ Detailed inventory.
 | | | 16K | @ MIDAS | Binary | DDT | Greenblatt DECtape
 | MUSCOM | | | | Source
 | MUSRUN | | | | Source
-| PORNISM | | | RWG; PORNIS 24 | | |
+| PORNISM | | | RWG; PORNIS 24 | Source | |
 | Spacewar | 1966? | 16K | WAR 44 | Source | | Sampson DECtape
 | | 1976 | | SPCWAR 164 | Source
 | SLAVE | 16K | | BKPH; SLAVE 134 | Source
