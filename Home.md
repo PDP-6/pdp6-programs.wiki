@@ -1,7 +1,7 @@
 Detailed inventory.
 
-| Program | Dating | Core | File name | Form | Symbols | Source
-| --- | --- | --- | --- | --- | --- | ---
+| Program | Dating | Core | File name | Form | Symbols | Source | Comment
+| --- | --- | --- | --- | --- | --- | --- | ---
 | 3406 | 1974 | | STAN.K; 3406 40 | Source
 | BIG | 1968-1972 | | | Source
 | CHESS | | 16K | @ CHESS | Binary | DDT | Greenblatt DECtape
