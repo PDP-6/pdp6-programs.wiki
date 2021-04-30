@@ -29,4 +29,4 @@ Detailed inventory.
 | SYSTEM GEN | | | SYSTEM GEN | Source
 | TECO | | 64/256K | @ TECO | Binary | No | | Code at 776000, MACDMP at 177400
 | | | | @ TECO | Binary | No | Greenblatt DECtape
-| | | | TECO 335 | Source
+| | 1971 | | TECO 187 | Source
