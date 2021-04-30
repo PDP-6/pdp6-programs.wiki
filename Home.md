@@ -3,7 +3,7 @@ Detailed inventory.
 | Program | Dating | Core | File name | Form | Symbols | Source | Comment
 | --- | --- | --- | --- | --- | --- | --- | ---
 | 3406 | 1974 | | STAN.K; 3406 40 | Source | | ToTS
-| BIG | 1968-1972 | (many) | | Source | | ToTS
+| BIG | 1968-1972 | | (many) | Source | | ToTS
 | CHESS | | 16K | @ CHESS | Binary | DDT | Greenblatt DECtape
 | Dazzle Dart | 1976 | 16K | DAZDRT 110 | Source | | ToTS
 | DDT | | | NTSDDT N77H | Source | | ToTS
