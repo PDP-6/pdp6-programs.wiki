@@ -16,7 +16,7 @@ Detailed inventory.
 | LISP | 1966 | 16K | @ LISP | Binary | DDT | Samson DECtape
 | MACDMP | | 256K | MACDMP MOBY1 | Source | | ToTS
 | | | 256K | MACDMP 6U256 | Source | | ToTS
-| MIDAS | | 256K | @ MIDAS | Binary | DDT | ToTS
+| MIDAS | | 256K | .; @ MIDAS | Binary | DDT | ToTS
 | | | 16K | @ MIDAS | Binary | DDT | Greenblatt DECtape
 | MUSCOM | | | | Source | | ToTS
 | MUSRUN | | | | Source | | ToTS
