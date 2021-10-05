@@ -27,6 +27,6 @@ Detailed inventory.
 | STINK | | >16K | @ STINK | Binary | SBLK | ToTS
 | | | | @ STINK | Binary | No | Greenblatt DECtape
 | SYSTEM GEN | | | SYSTEM GEN | Source | | ToTS
-| TECO | 1967? | 64/256K | @ TECO | Binary | No | ToTS | Code at 776000, MACDMP at 177400
+| TECO | 1967? | 64/256K | .; @ TECO | Binary | No | ToTS | Code at 776000, MACDMP at 177400
 | | | 16K | @ TECO | Binary | No | Greenblatt DECtape
 | | 1971 | | TECO 187 | Source | | ToTS
