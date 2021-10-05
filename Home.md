@@ -24,9 +24,9 @@ Detailed inventory.
 | Spacewar | 1966? | 16K | WAR 44 | Source | | Sampson DECtape
 | | 1976 | | SPCWAR 164 | Source | | ToTS
 | SLAVE | 16K | | BKPH; SLAVE 134 | Source | | ToTS
-| STINK | | >16K | @ STINK | Binary | SBLK | | ToTS
+| STINK | | >16K | @ STINK | Binary | SBLK | ToTS
 | | | | @ STINK | Binary | No | Greenblatt DECtape
 | SYSTEM GEN | | | SYSTEM GEN | Source | | ToTS
-| TECO | 1967? | 64/256K | @ TECO | Binary | No | | Code at 776000, MACDMP at 177400
+| TECO | 1967? | 64/256K | @ TECO | Binary | No | ToTS | Code at 776000, MACDMP at 177400
 | | | 16K | @ TECO | Binary | No | Greenblatt DECtape
 | | 1971 | | TECO 187 | Source | | ToTS
