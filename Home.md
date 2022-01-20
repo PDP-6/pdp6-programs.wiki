@@ -18,7 +18,7 @@ Detailed inventory.
 | | | 256K | MACDMP 6U256 | Source | | ToTS
 | MIDAS | | 256K | .; @ MIDAS | Binary | DDT | ToTS
 | | | 16K | @ MIDAS | Binary | DDT | Greenblatt DECtape
-| | | 18K | MIDAS 16K | Binary | | Samson DECtape
+| | | 16K | MIDAS 16K | Binary | SBLK | Samson DECtape
 | MUSCOM | | | | Source | | ToTS
 | MUSRUN | | | | Source | | ToTS
 | PORNISM | | | RWG; PORNIS 24 | Source | | ToTS
