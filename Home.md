@@ -29,6 +29,7 @@ Detailed inventory.
 | SLAVE | 16K | | BKPH; SLAVE 134 | Source | | ToTS
 | STINK | | >16K | .; @ STINK | Binary | SBLK | ToTS
 | | | | @ STINK | Binary | No | Greenblatt DECtape
+| | | | SYSENG; STINK 107 | Source | | ToTS
 | | | | H; STINK 10-2 | Source | | ToTS
 | SYSTEM GEN | | | SYSTEM GEN | Source | | ToTS
 | TECO | 1967? | 64/256K | .; @ TECO | Binary | No | ToTS | Code at 776000, MACDMP at 177400
