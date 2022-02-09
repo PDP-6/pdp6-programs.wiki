@@ -6,14 +6,16 @@ Detailed inventory.
 | BIG | 1968-1972 | | (many) | Source | | ToTS
 | CHESS | | 16K | @ CHESS | Binary | DDT | Greenblatt DECtape
 | Dazzle Dart | 1976 | 16K | DAZDRT 110 | Source | | ToTS
-| DDT | | | NTSDDT N77H | Source | | ToTS
-| | 1966 | 16K | | Binary | No | Part of @ LISP
+| DDT | | | NTSDDT N77F | Source | | ToTS
+| | 1971 | | NTSDDT N77H | Source | | ToTS
+| | 1967 | 16K | | Binary | No | Part of @ LISP
+| | | | @ HACTRN | Binary | No | Samson DECtape | Timesharing DDT
 | FLIGHT | | 16K | DS; FLIGHT 306 | Source | | ToTS
 | GALAXY | | 16K | MS; GALAXY 18 | Source | | ToTS
 | GAS | | 16K | DISP GAS3 | Source | | ToTS
 | LIFE | | | LIFE BIN | Binary | SBLK | ToTS
 | | | 16K | RWG; MLIFE 21 | Source | | ToTS
-| LISP | 1966 | 16K | @ LISP | Binary | DDT | Samson DECtape
+| LISP | 1967 | 16K | @ LISP | Binary | DDT | Samson DECtape
 | MACDMP | | 256K | MACDMP MOBY1 | Source | | ToTS
 | | | 256K | MACDMP 6U256 | Source | | ToTS
 | MIDAS | | 256K | .; @ MIDAS | Binary | DDT | ToTS
