@@ -37,6 +37,6 @@ Detailed inventory.
 | TECO | 1967? | 64/256K | .; @ TECO | Binary | No | ToTS | Code at 776000, MACDMP at 177400
 | | | 16K | @ TECO | Binary | No | Greenblatt DECtape
 | | | | TECO REL | Binary | Yes | Samson DECtape
-| | | | TECO DUMP | Binary | No | Samson DECtape | Timesharing.
+| | 1970 | | TECO DUMP | Binary | No | Samson DECtape | Timesharing.
 | | | | TECO 10-106 | Source | | ToTS
 | | 1971 | | TECO 187 | Source | | ToTS
