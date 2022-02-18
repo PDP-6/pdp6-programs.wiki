@@ -14,6 +14,7 @@ Detailed inventory.
 | GALAXY | | 16K | MS; GALAXY 18 | Source | | ToTS
 | GAS | | 16K | DISP GAS3 | Source | | ToTS
 | LIFE | | | LIFE BIN | Binary | SBLK | ToTS
+| | | | LIFE BIN | Binary | SBLK | Samson DECtape
 | | | 16K | RWG; MLIFE 21 | Source | | ToTS
 | LISP | 1967 | 16K | @ LISP | Binary | DDT | Samson DECtape
 | MACDMP | | 256K | MACDMP MOBY1 | Source | | ToTS
